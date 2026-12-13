@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "thunderstorm",
+  "version": "${version}",
+  "name": "ThunderStorm",
+  "description": "Client-side visual and utility mod for Minecraft 1.21.11",
+  "authors": ["dj"],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/thunderstorm/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "main": [
+      {
+        "adapter": "kotlin",
+        "value": "dev.thunderstorm.ThunderStorm"
+      }
+    ],
+    "client": [
+      {
+        "adapter": "kotlin",
+        "value": "dev.thunderstorm.client.ThunderStormClient"
+      }
+    ]
+  },
+  "mixins": [
+    "thunderstorm.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*",
+    "fabric-language-kotlin": "*"
+  }
+}
